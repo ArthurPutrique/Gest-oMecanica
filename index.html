@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101311">
+  <meta name="description" content="Conheça a ThomasTurbano Mecânica, nossos serviços e produtos.">
+  <title>ThomasTurbano Mecânica | Cuidado que move</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progresso-rolagem" id="progresso-rolagem" aria-hidden="true"></div>
+  <header class="menu-publico" id="menu-publico">
+    <a class="marca-publica" href="#inicio" aria-label="ThomasTurbano Mecânica - início">
+      <img src="logo.svg" alt="" width="42" height="42">
+      <span><strong>THOMAS<span>TURBANO</span></strong><small>MECÂNICA AUTOMOTIVA</small></span>
+    </a>
+    <nav aria-label="Navegação da página">
+      <a href="#nossa-historia">Nossa história</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#oficina">Nos conheça</a>
+      <a href="#loja">Loja</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <button class="botao-area-thomas" type="button" data-entrar-thomas>Área do Thomas <span>↗</span></button>
+  </header>
+
+  <div class="aplicativo">
+    <aside class="barra-lateral" aria-label="Navegação principal">
+      <a class="marca" href="#" aria-label="ThomasTurbano Mecânica - início">
+        <img src="logo.svg" alt="" width="42" height="42">
+        <span class="marca-texto"><strong>THOMAS<span>TURBANO</span></strong><small>MECÂNICA AUTOMOTIVA</small></span>
+      </a>
+
+      <div class="rotulo-menu">MENU PRINCIPAL</div>
+      <nav class="navegacao">
+        <button class="item-menu ativo" data-pagina="painel"><span class="icone">◫</span>Visão geral</button>
+        <button class="item-menu" data-pagina="ordens"><span class="icone">▤</span>Ordens de serviço</button>
+        <button class="item-menu" data-pagina="finalizadas"><span class="icone">✓</span>Finalizadas</button>
+        <button class="item-menu" data-pagina="clientes"><span class="icone">♙</span>Clientes</button>
+        <button class="item-menu" data-pagina="estoque"><span class="icone">▦</span>Estoque</button>
+        <button class="item-menu" data-pagina="loja"><span class="icone">◇</span>Loja</button>
+        <button class="item-menu" data-pagina="contato"><span class="icone">✉</span>Contato</button>
+      </nav>
+
+      <div class="cartao-oficina">
+        <div class="icone-caixa">🔧</div>
+        <strong>Sua oficina, organizada.</strong>
+        <p>Controle serviços e acompanhe o dia a dia em um só lugar.</p>
+        <span class="etiqueta-ao-vivo"><i></i> OFICINA ABERTA</span>
+      </div>
+
+      <div class="perfil">
+        <div class="avatar" id="avatar-perfil">TT</div>
+        <div><strong id="nome-perfil">ThomasTurbano</strong><small id="funcao-perfil">Acesso público</small></div>
+        <span class="perfil-menu">•••</span>
+      </div>
+    </aside>
+
+    <main class="conteudo">
+      <header class="cabecalho">
+        <div class="titulo-cabecalho">
+          <div class="migalha">OFICINA <span>/</span> <b id="migalha-pagina">VISÃO GERAL</b></div>
+          <h1 id="titulo-pagina">Olá, Thomas <span>✦</span></h1>
+          <p id="subtitulo-pagina">Aqui está o resumo da sua oficina hoje.</p>
+        </div>
+        <div class="acoes-cabecalho">
+          <div class="data-hoje"><span class="icone-calendario">▦</span><span id="data-atual"></span></div>
+          <button class="botao-secundario" id="botao-acesso" type="button">Entrar como Thomas</button>
+          <button class="botao-primario" id="botao-nova-ordem"><span>＋</span> Nova ordem</button>
+        </div>
+      </header>
+
+      <section id="conteudo-pagina" aria-live="polite"></section>
+      <footer class="rodape"><span>THOMASTURBANO MECÂNICA</span><span id="texto-rodape">DADOS SALVOS NESTE NAVEGADOR.</span><span>© <span id="ano-copyright"></span> THOMASTURBANO MECÂNICA. TODOS OS DIREITOS RESERVADOS.</span></footer>
+    </main>
+  </div>
+
+  <dialog id="modal-ordem" class="modal">
+    <form id="formulario-ordem" method="dialog">
+      <div class="modal-cabecalho">
+        <div><div class="migalha">OFICINA <span>/</span> NOVO REGISTRO</div><h2>Nova ordem de serviço</h2></div>
+        <button class="botao-fechar" type="button" id="fechar-modal" aria-label="Fechar">×</button>
+      </div>
+      <label>Nome do cliente<input name="cliente" required maxlength="70" placeholder="Ex.: João da Silva"></label>
+      <label>Telefone / WhatsApp do cliente<input name="telefone" required maxlength="20" type="tel" placeholder="(51) 99999-9999"></label>
+      <div class="campos-lado-a-lado">
+        <label>Veículo<input name="veiculo" required maxlength="70" placeholder="Ex.: Honda Civic 2020"></label>
+        <label>Placa<input name="placa" required maxlength="8" placeholder="ABC-1D23"></label>
+      </div>
+      <label>Serviço solicitado<input name="servico" required maxlength="120" placeholder="Ex.: Revisão preventiva"></label>
+      <div class="campos-lado-a-lado">
+        <label>Mão de obra (R$)<input name="valor" type="number" min="0" step="0.01" required placeholder="0,00"></label>
+        <label>Previsão de entrega<input name="entrega" type="date" required></label>
+      </div>
+      <div class="campos-lado-a-lado">
+        <label>Mecânico responsável<input name="mecanico" required maxlength="80" placeholder="Quem vai executar o serviço?"></label>
+        <label>Quilometragem<input name="quilometragem" type="number" min="0" step="1" placeholder="Opcional"></label>
+      </div>
+      <label>Diagnóstico / reclamação do cliente<textarea name="diagnostico" maxlength="1000" rows="3" placeholder="Descreva o problema relatado ou o diagnóstico inicial."></textarea></label>
+      <section class="produtos-comanda">
+        <strong>Produtos do estoque</strong>
+        <p>Os produtos escolhidos serão descontados do estoque ao criar a ordem.</p>
+        <div class="adicionar-produto-comanda">
+          <select id="produto-para-comanda" aria-label="Produto do estoque"></select>
+          <button type="button" class="botao-secundario" id="adicionar-produto-comanda">＋ Adicionar</button>
+        </div>
+        <div class="lista-produtos-comanda" id="lista-produtos-comanda"></div>
+      </section>
+      <div class="botoes-modal"><button type="button" class="botao-secundario" id="cancelar-modal">Cancelar</button><button type="submit" class="botao-primario">Criar ordem <span>→</span></button></div>
+    </form>
+  </dialog>
+
+  <dialog id="modal-detalhes-ordem" class="modal modal-amplo">
+    <form id="formulario-detalhes-ordem" method="dialog">
+      <div class="modal-cabecalho">
+        <div><div class="migalha">OFICINA <span>/</span> ACOMPANHAMENTO</div><h2 id="titulo-detalhes-ordem">Ordem de serviço</h2></div>
+        <button class="botao-fechar" type="button" data-fechar-detalhes-ordem aria-label="Fechar">×</button>
+      </div>
+      <input type="hidden" name="ordemId">
+      <div id="resumo-detalhes-ordem" class="resumo-detalhes-ordem"></div>
+      <div class="campos-lado-a-lado">
+        <label>Mecânico responsável<input name="mecanico" required maxlength="80"></label>
+        <label>Data de entrega<input name="entrega" type="date" required></label>
+      </div>
+      <div class="campos-lado-a-lado">
+        <label>Contato do cliente<input name="telefone" required maxlength="20" type="tel"></label>
+        <label>Quilometragem<input name="quilometragem" type="number" min="0" step="1"></label>
+      </div>
+      <label>Diagnóstico / reclamação<textarea name="diagnostico" maxlength="1000" rows="3"></textarea></label>
+      <label>O que já foi feito<textarea name="feito" maxlength="3000" rows="4" placeholder="Peças trocadas, testes realizados e serviços concluídos."></textarea></label>
+      <label>O que falta fazer<textarea name="faltaFazer" maxlength="2000" rows="3" placeholder="Etapas pendentes para concluir o serviço."></textarea></label>
+      <label>Observações do mecânico<textarea name="observacoes" maxlength="2000" rows="3" placeholder="Observações importantes para a equipe."></textarea></label>
+      <label>Relatório técnico do veículo<textarea name="relatorio" maxlength="4000" rows="5" placeholder="Resumo detalhado do estado do veículo e do trabalho realizado."></textarea></label>
+      <div class="acoes-status-ordem">
+        <strong>Status do serviço</strong>
+        <button type="button" class="botao-secundario" data-status-os="Em andamento">Em andamento</button>
+        <button type="button" class="botao-secundario" data-status-os="Aguardando peças">Aguardando a chegada de peças</button>
+        <button type="button" class="botao-secundario" data-status-os="Concluído">Finalizar serviço</button>
+      </div>
+      <div class="botoes-modal">
+        <button type="button" class="botao-secundario" id="imprimir-relatorio-os">Imprimir relatório</button>
+        <button type="button" class="botao-secundario" data-fechar-detalhes-ordem>Fechar</button>
+        <button type="submit" class="botao-primario">Salvar alterações <span>→</span></button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="modal-relatorio-cliente" class="modal modal-amplo">
+    <div class="modal-cabecalho">
+      <div><div class="migalha">CLIENTES <span>/</span> HISTÓRICO E RELATÓRIO</div><h2 id="titulo-relatorio-cliente">Relatório do cliente</h2></div>
+      <button class="botao-fechar" type="button" data-fechar-relatorio-cliente aria-label="Fechar">×</button>
+    </div>
+    <div id="conteudo-relatorio-cliente"></div>
+    <div class="botoes-modal">
+      <button type="button" class="botao-secundario" id="imprimir-relatorio-cliente">Imprimir relatório</button>
+      <button type="button" class="botao-secundario" data-fechar-relatorio-cliente>Fechar</button>
+    </div>
+  </dialog>
+
+  <dialog id="modal-detalhes-produto" class="modal modal-amplo modal-detalhes-produto">
+    <div class="modal-cabecalho">
+      <div><div class="migalha">LOJA <span>/</span> DETALHES DO PRODUTO</div><h2 id="titulo-detalhes-produto">Produto</h2></div>
+      <button class="botao-fechar" type="button" data-fechar-detalhes-produto aria-label="Fechar">×</button>
+    </div>
+    <div class="detalhe-produto-layout">
+      <div>
+        <div class="foto-produto-detalhe"><img id="foto-principal-produto" src="logo.svg" alt=""></div>
+        <div class="galeria-miniaturas" id="galeria-miniaturas"></div>
+      </div>
+      <div class="texto-detalhe-produto">
+        <span class="contato-selo">THOMASTURBANO · OFICINA</span>
+        <p id="descricao-detalhes-produto"></p>
+        <strong id="preco-detalhes-produto" class="preco-detalhe-produto"></strong>
+        <small>Imagens ilustrativas do produto. Pedido salvo somente neste navegador.</small>
+        <button class="botao-primario" id="comprar-detalhe-produto" type="button">＋ Adicionar à sacola</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="modal-acesso-thomas" class="modal modal-acesso">
+    <form id="formulario-acesso-thomas" method="dialog">
+      <div class="modal-cabecalho">
+        <div><div class="migalha">THOMASTURBANO <span>/</span> ÁREA DA OFICINA</div><h2 id="titulo-acesso-thomas">Acesso do Thomas</h2></div>
+        <button class="botao-fechar" type="button" data-fechar-acesso aria-label="Fechar">×</button>
+      </div>
+      <p id="descricao-acesso-thomas" class="texto-login"></p>
+      <label>PIN local<input id="pin-thomas" name="pin" type="password" inputmode="numeric" pattern="[0-9]{4,8}" minlength="4" maxlength="8" autocomplete="off" required></label>
+      <label id="campo-confirmar-pin" class="escondido">Confirme o PIN<input id="confirmar-pin-thomas" name="confirmarPin" type="password" inputmode="numeric" pattern="[0-9]{4,8}" minlength="4" maxlength="8" autocomplete="off"></label>
+      <p id="erro-acesso-thomas" class="mensagem-acesso" role="alert"></p>
+      <div class="botoes-modal">
+        <button type="button" class="botao-secundario" id="continuar-como-cliente">Continuar como cliente</button>
+        <button type="submit" class="botao-primario" id="botao-confirmar-acesso">Entrar no painel <span>→</span></button>
+      </div>
+      <button type="button" class="link-redefinir-pin escondido" id="redefinir-pin">Esqueci o PIN local</button>
+      <small class="aviso-pin">PIN local apenas para separar as telas. Não é uma autenticação segura.</small>
+    </form>
+  </dialog>
+
+  <dialog id="modal-produto" class="modal">
+    <form id="formulario-produto" method="dialog">
+      <div class="modal-cabecalho">
+        <div><div class="migalha">ESTOQUE <span>/</span> CADASTRO</div><h2 id="titulo-modal-produto">Novo produto</h2></div>
+        <button class="botao-fechar" type="button" data-fechar-produto aria-label="Fechar">×</button>
+      </div>
+      <input type="hidden" name="produtoId">
+      <label>Nome do produto<input name="nome" required maxlength="80" placeholder="Ex.: Filtro de óleo"></label>
+      <div class="campos-lado-a-lado">
+        <label>Categoria<input name="categoria" required maxlength="50" placeholder="Ex.: Filtros"></label>
+        <label>Unidade<input name="unidade" required maxlength="20" placeholder="Ex.: unidade"></label>
+      </div>
+      <div class="campos-lado-a-lado">
+        <div class="campo-quantidade-produto"><label for="quantidade-produto">Quantidade disponível</label><span class="controle-quantidade"><button type="button" data-ajustar-estoque="-1" aria-label="Diminuir quantidade">−</button><input id="quantidade-produto" name="quantidade" type="number" min="0" step="1" required value="0"><button type="button" data-ajustar-estoque="1" aria-label="Aumentar quantidade">＋</button></span></div>
+        <label>Preço unitário (R$)<input name="valor" type="number" min="0" step="0.01" required value="0"></label>
+      </div>
+      <div class="botoes-modal">
+        <button type="button" class="botao-perigo escondido" id="excluir-produto">Excluir produto</button>
+        <button type="button" class="botao-secundario" data-fechar-produto>Cancelar</button>
+        <button type="submit" class="botao-primario">Salvar produto <span>→</span></button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="modal-compra" class="modal">
+    <form id="formulario-compra" method="dialog">
+      <div class="modal-cabecalho">
+        <div><div class="migalha">LOJA DA MECÂNICA <span>/</span> PEDIDO</div><h2>Concluir pedido</h2></div>
+        <button class="botao-fechar" type="button" data-fechar-compra aria-label="Fechar">×</button>
+      </div>
+      <p class="aviso-compra">Pedido demonstrativo: não há cobrança nem envio online nesta versão.</p>
+      <label>Seu nome<input name="cliente" required maxlength="70" placeholder="Como podemos chamar você?"></label>
+      <label>WhatsApp para contato<input name="whatsapp" required maxlength="20" type="tel" placeholder="(11) 99999-9999"></label>
+      <div class="resumo-compra" id="resumo-compra"></div>
+      <div class="botoes-modal"><button type="button" class="botao-secundario" data-fechar-compra>Voltar à loja</button><button type="submit" class="botao-primario">Registrar pedido <span>→</span></button></div>
+    </form>
+  </dialog>
+
+  <dialog id="modal-produto-loja" class="modal">
+    <form id="formulario-produto-loja" method="dialog">
+      <div class="modal-cabecalho">
+        <div><div class="migalha">LOJA <span>/</span> CATÁLOGO</div><h2 id="titulo-produto-loja">Adicionar produto</h2></div>
+        <button class="botao-fechar" type="button" data-fechar-loja aria-label="Fechar">×</button>
+      </div>
+      <input type="hidden" name="produtoId">
+      <label>Nome do produto<input name="nome" required maxlength="80" placeholder="Ex.: Moletom ThomasTurbano"></label>
+      <label>Descrição<input name="detalhe" required maxlength="120" placeholder="Material, tamanho ou detalhes"></label>
+      <div class="campos-lado-a-lado">
+        <label>Preço (R$)<input name="valor" type="number" min="0.01" step="0.01" required></label>
+        <label>Estampa
+          <select name="imagem" required>
+            <option value="images/camiseta.svg">Camiseta</option>
+            <option value="images/caneca.svg">Caneca</option>
+            <option value="images/chaveiro.svg">Chaveiro</option>
+            <option value="images/carteira.svg">Carteira</option>
+            <option value="images/bone.svg">Boné</option>
+            <option value="images/adesivos.svg">Adesivos</option>
+            <option value="images/chave-combinada.svg">Jogo de chaves combinadas</option>
+            <option value="images/jogo-soquetes.svg">Jogo de soquetes</option>
+            <option value="images/chave-catraca.svg">Chave de catraca</option>
+            <option value="images/lanterna-inspecao.svg">Lanterna de inspeção</option>
+          </select>
+        </label>
+      </div>
+      <p class="texto-login">As imagens disponíveis já incluem a marca ThomasTurbano.</p>
+      <div class="botoes-modal"><button type="button" class="botao-perigo escondido" id="excluir-produto-loja">Excluir produto</button><button type="button" class="botao-secundario" data-fechar-loja>Cancelar</button><button type="submit" class="botao-primario">Salvar produto <span>→</span></button></div>
+    </form>
+  </dialog>
+
+  <section id="conteudo-impressao" class="escondido" aria-hidden="true"></section>
+  <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

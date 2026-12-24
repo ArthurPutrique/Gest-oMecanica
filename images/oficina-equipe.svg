@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" fill="none">
+  <defs><linearGradient id="f" x1="36" y1="33" x2="844" y2="617" gradientUnits="userSpaceOnUse"><stop stop-color="#303B31"/><stop offset="1" stop-color="#111613"/></linearGradient><linearGradient id="v" x1="185" y1="375" x2="661" y2="535" gradientUnits="userSpaceOnUse"><stop stop-color="#798979"/><stop offset="1" stop-color="#252D27"/></linearGradient></defs>
+  <rect width="900" height="650" rx="26" fill="url(#f)"/>
+  <path d="M0 442h900v208H0z" fill="#101411"/><path d="M0 442h900" stroke="#D9FF58" stroke-opacity=".38" stroke-width="3"/>
+  <path d="M97 125h708v14H97zM122 146v295m650-295v295" stroke="#667267" stroke-width="12"/>
+  <path d="M144 182h167v11H144zm0 34h167v8H144zm0 31h167v8H144zM599 182h158v11H599zm0 34h158v8H599z" fill="#A4B0A1" fill-opacity=".24"/>
+  <path d="m180 402 72-113c13-20 35-33 59-33h225c27 0 52 15 64 39l50 101 45 21c18 9 30 27 30 48v15H119v-18c0-22 14-42 34-50l27-10Z" fill="url(#v)" stroke="#A6B1A5" stroke-opacity=".6" stroke-width="5"/>
+  <path d="m318 274-56 104h346l-48-97c-7-13-20-21-35-21H344c-11 0-21 5-26 14Z" fill="#A8B5AA" fill-opacity=".28" stroke="#C1CCC0" stroke-opacity=".5" stroke-width="4"/>
+  <circle cx="267" cy="488" r="40" fill="#111411" stroke="#9AA69B" stroke-width="10"/><circle cx="267" cy="488" r="12" fill="#D9FF58"/>
+  <circle cx="642" cy="488" r="40" fill="#111411" stroke="#9AA69B" stroke-width="10"/><circle cx="642" cy="488" r="12" fill="#D9FF58"/>
+  <g transform="translate(702 293)">
+    <path d="M42 117c0-37 14-65 36-72v-22a23 23 0 0 1 46 0v22c23 7 37 35 37 72v47H42v-47Z" fill="#D9FF58"/>
+    <path d="M89 45v61" stroke="#222A23" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="101" cy="23" r="25" fill="#C5A184"/><path d="M75 19c4-26 48-31 56 1-15-9-35-7-56-1Z" fill="#303831"/>
+  </g>
+  <path d="M58 565h784" stroke="#D9FF58" stroke-opacity=".4" stroke-width="2"/>
+  <text x="58" y="607" fill="#D9FF58" font-family="Arial,sans-serif" font-size="17" letter-spacing="4">TRABALHO FEITO COM ATENÇÃO</text>
+</svg>

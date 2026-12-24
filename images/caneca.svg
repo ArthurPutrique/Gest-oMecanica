@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none">
+  <defs><linearGradient id="porcelana" x1="130" x2="334" y1="90" y2="280" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#a8b1a5"/></linearGradient></defs>
+  <rect width="480" height="360" rx="26" fill="#171c18"/>
+  <circle cx="239" cy="179" r="132" fill="#d9ff58" fill-opacity=".035"/>
+  <path d="M151 102h172v154c0 21-17 38-38 38h-96c-21 0-38-17-38-38V102Z" fill="url(#porcelana)"/>
+  <path d="M323 126h22a42 42 0 0 1 0 84h-22" stroke="#bbc4b9" stroke-width="17"/>
+  <path d="M151 114h172" stroke="#7d8779" stroke-opacity=".36" stroke-width="5"/>
+  <rect x="197" y="149" width="80" height="72" rx="18" fill="#d9ff58"/>
+  <path d="m244 160-23 27 16 2 1 19 24-29-16-2-2-17Z" fill="#171c18"/>
+  <text x="237" y="244" fill="#252c23" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5" text-anchor="middle">THOMASTURBANO</text>
+  <ellipse cx="237" cy="294" fill="#000" fill-opacity=".2" rx="105" ry="12"/>
+</svg>

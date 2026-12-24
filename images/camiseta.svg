@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none">
+  <defs><linearGradient id="tecido" x1="140" x2="340" y1="80" y2="310" gradientUnits="userSpaceOnUse"><stop stop-color="#343c32"/><stop offset="1" stop-color="#151a16"/></linearGradient></defs>
+  <rect width="480" height="360" rx="26" fill="#171c18"/>
+  <circle cx="238" cy="176" r="132" fill="#d9ff58" fill-opacity=".035"/>
+  <path d="m166 81 42-19c11 19 24 28 39 28s28-9 39-28l42 19 57 42-35 47-31-19v135H175V151l-31 19-35-47 57-42Z" fill="url(#tecido)" stroke="#555f50" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M208 62c5 21 18 31 39 31s34-10 39-31M175 151v135m144-135v135" stroke="#828b7d" stroke-opacity=".35" stroke-width="3"/>
+  <rect x="213" y="156" width="68" height="68" rx="16" fill="#d9ff58"/>
+  <path d="m255 168-20 23 14 2 1 16 21-24-14-2-2-15Z" fill="#171c18"/>
+  <text x="247" y="243" fill="#e9eee4" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2" text-anchor="middle">THOMASTURBANO</text>
+</svg>

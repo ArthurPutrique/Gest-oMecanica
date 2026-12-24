@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs><linearGradient id="f" x1="60" y1="0" x2="875" y2="600" gradientUnits="userSpaceOnUse"><stop stop-color="#2B352D"/><stop offset="1" stop-color="#111512"/></linearGradient></defs>
+  <rect width="900" height="600" rx="24" fill="url(#f)"/>
+  <path d="M0 431h900v169H0z" fill="#0D110E"/><path d="M0 430h900" stroke="#D9FF58" stroke-opacity=".23" stroke-width="3"/>
+  <path d="M86 110h728v13H86zM119 130v300m659-300v300" stroke="#687469" stroke-width="10"/>
+  <path d="M157 175h153v11H157zm0 34h153v8H157zm450-34h136v11H607z" fill="#B5C0B2" fill-opacity=".25"/>
+  <path d="M185 390h474l-54-100c-12-23-37-38-63-38H333c-24 0-46 12-59 32l-68 106Z" fill="#374139" stroke="#A3AFA3" stroke-opacity=".6" stroke-width="5"/>
+  <path d="m334 258-55 87h325l-42-82c-6-12-18-19-32-19H361c-11 0-21 5-27 14Z" fill="#A8B5AA" fill-opacity=".23" stroke="#BECABD" stroke-opacity=".43" stroke-width="4"/>
+  <circle cx="284" cy="413" r="37" fill="#0D110E" stroke="#A1ADA0" stroke-width="9"/><circle cx="284" cy="413" r="11" fill="#D9FF58"/>
+  <circle cx="584" cy="413" r="37" fill="#0D110E" stroke="#A1ADA0" stroke-width="9"/><circle cx="584" cy="413" r="11" fill="#D9FF58"/>
+  <g transform="translate(688 276)"><rect x="0" y="0" width="89" height="126" rx="13" fill="#202820" stroke="#D9FF58" stroke-width="5"/><rect x="12" y="14" width="65" height="43" rx="6" fill="#D9FF58" fill-opacity=".82"/><path d="M19 93h52M19 108h34" stroke="#B6C2B3" stroke-width="6" stroke-linecap="round"/><path d="m24 37 10 9 19-24" stroke="#182019" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="68" y="520" fill="#E8EEE7" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">AVALIAÇÃO COM CLAREZA</text>
+</svg>

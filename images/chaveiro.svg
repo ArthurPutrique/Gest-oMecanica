@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none">
+  <rect width="480" height="360" rx="26" fill="#171c18"/>
+  <circle cx="240" cy="177" r="132" fill="#d9ff58" fill-opacity=".035"/>
+  <circle cx="166" cy="156" r="48" stroke="#c6cec3" stroke-width="12"/>
+  <circle cx="166" cy="156" r="27" stroke="#677164" stroke-width="5"/>
+  <path d="m201 184 99-99a50 50 0 0 1 69 70l-18 18-21-19-20 20 18 21-20 20-21-18-22 22-21-20 19-21-26-25-36 37-21-15Z" fill="#a5afa1" stroke="#d4dbd1" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="230" y="167" width="81" height="78" rx="18" transform="rotate(-45 230 167)" fill="#d9ff58"/>
+  <path d="m283 170-22 25 15 2 1 16 22-27-15-2-1-14Z" fill="#171c18"/>
+  <text x="243" y="290" fill="#e9eee4" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2" text-anchor="middle">THOMASTURBANO</text>
+</svg>

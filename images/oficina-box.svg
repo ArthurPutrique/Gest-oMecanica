@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs><linearGradient id="f" x1="0" y1="0" x2="900" y2="600" gradientUnits="userSpaceOnUse"><stop stop-color="#303A31"/><stop offset="1" stop-color="#111512"/></linearGradient></defs>
+  <rect width="900" height="600" rx="24" fill="url(#f)"/><path d="M0 426h900v174H0z" fill="#0D110E"/>
+  <path d="M83 100h734v14H83zM122 122v304m655-304v304" stroke="#768276" stroke-width="10"/>
+  <path d="M152 159h184v14H152zm0 38h184v8H152zm413-38h183v14H565zm0 38h183v8H565z" fill="#B5C0B2" fill-opacity=".25"/>
+  <path d="M242 430V224m407 206V224" stroke="#D9FF58" stroke-opacity=".72" stroke-width="10"/>
+  <path d="M205 385h473l-48-100c-12-24-37-40-64-40H333c-24 0-47 13-60 33l-68 107Z" fill="#39433B" stroke="#A5B0A2" stroke-opacity=".65" stroke-width="5"/>
+  <path d="m329 250-56 87h327l-43-83c-6-12-18-19-32-19H357c-11 0-22 6-28 15Z" fill="#A8B5AA" fill-opacity=".24" stroke="#C2CEC0" stroke-opacity=".45" stroke-width="4"/>
+  <circle cx="296" cy="414" r="39" fill="#0D110E" stroke="#A1ADA0" stroke-width="9"/><circle cx="296" cy="414" r="12" fill="#D9FF58"/>
+  <circle cx="592" cy="414" r="39" fill="#0D110E" stroke="#A1ADA0" stroke-width="9"/><circle cx="592" cy="414" r="12" fill="#D9FF58"/>
+  <path d="M114 480h674" stroke="#D9FF58" stroke-opacity=".25" stroke-width="2"/>
+  <text x="114" y="533" fill="#E8EEE7" font-family="Arial,sans-serif" font-size="19" letter-spacing="5">ESPAÇO DE CUIDADO</text>
+</svg>

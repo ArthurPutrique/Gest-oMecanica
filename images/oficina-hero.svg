@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="fundo" x1="140" y1="80" x2="1510" y2="880" gradientUnits="userSpaceOnUse"><stop stop-color="#29332B"/><stop offset=".48" stop-color="#151A17"/><stop offset="1" stop-color="#090C0B"/></linearGradient>
+    <linearGradient id="luz" x1="790" y1="160" x2="790" y2="550" gradientUnits="userSpaceOnUse"><stop stop-color="#D9FF58" stop-opacity=".42"/><stop offset="1" stop-color="#D9FF58" stop-opacity="0"/></linearGradient>
+    <linearGradient id="carro" x1="820" y1="440" x2="1150" y2="705" gradientUnits="userSpaceOnUse"><stop stop-color="#59665B"/><stop offset=".55" stop-color="#242B26"/><stop offset="1" stop-color="#111613"/></linearGradient>
+    <filter id="brilho" x="540" y="130" width="500" height="510" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="42"/></filter>
+    <pattern id="linhas" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" stroke="#E8F0E7" stroke-opacity=".035"/></pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#fundo)"/>
+  <rect width="1600" height="900" fill="url(#linhas)"/>
+  <path d="M0 680h1600v220H0z" fill="#0C100E"/>
+  <path d="M0 674h1600" stroke="#D9FF58" stroke-opacity=".17" stroke-width="2"/>
+  <path d="M575 214h459v22H575z" fill="#D9FF58" fill-opacity=".72" filter="url(#brilho)"/>
+  <path d="M623 190h355v16H623z" fill="#D9FF58" fill-opacity=".7"/>
+  <path d="M650 207 496 673h817L1008 207H650Z" fill="url(#luz)" opacity=".42"/>
+  <path d="M156 167h20v506h-20zM1420 167h20v506h-20z" fill="#343C35"/>
+  <path d="M177 250h1244v18H177z" fill="#303831"/>
+  <path d="M210 286h210v12H210zm0 38h210v8H210zm0 30h210v8H210zM1190 286h205v12h-205zm0 38h205v8h-205zm0 30h205v8h-205z" fill="#8C988D" fill-opacity=".28"/>
+  <path d="M302 671V451h34v220m894 0V451h34v220" stroke="#D9FF58" stroke-opacity=".8" stroke-width="10"/>
+  <path d="M312 452h28v115h-28zm910 0h28v115h-28z" fill="#D9FF58" fill-opacity=".3"/>
+  <path d="m663 591 65-112c14-25 43-41 72-41h245c32 0 62 17 76 46l56 107 49 23c22 10 36 32 36 56v23H563v-27c0-26 15-49 38-59l62-16Z" fill="url(#carro)" stroke="#879287" stroke-opacity=".5" stroke-width="5"/>
+  <path d="m762 477-56 104h421l-51-101c-8-16-24-26-42-26H806c-18 0-35 9-44 23Z" fill="#849084" fill-opacity=".36" stroke="#ADB9AA" stroke-opacity=".4" stroke-width="4"/>
+  <path d="m923 455 1 126m-219 2-76 25m498-21 83 19" stroke="#A8B3A7" stroke-opacity=".42" stroke-width="5"/>
+  <path d="M605 627h77m560 0h80" stroke="#D9FF58" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="722" cy="680" r="44" fill="#0A0D0B" stroke="#788379" stroke-width="11"/><circle cx="722" cy="680" r="15" fill="#AAB5AA"/>
+  <circle cx="1193" cy="680" r="44" fill="#0A0D0B" stroke="#788379" stroke-width="11"/><circle cx="1193" cy="680" r="15" fill="#AAB5AA"/>
+  <path d="M93 741h1414" stroke="#E4ECE4" stroke-opacity=".08" stroke-width="2"/>
+  <text x="102" y="829" fill="#D9FF58" font-family="Arial,sans-serif" font-size="17" letter-spacing="8">THOMASTURBANO · CUIDADO QUE MOVE</text>
+</svg>
