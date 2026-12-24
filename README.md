@@ -2,7 +2,7 @@
 
 Sistema local de apresentação e gestão da ThomasTurbano Mecânica. A versão atual
 abre diretamente no navegador e guarda os cadastros no próprio navegador, sem precisar
-iniciar servidor ou instalar Java, Maven, Docker, WSL ou banco de dados.
+iniciar servidor ou instalar ferramentas ou banco de dados.
 
 > **Importante:** esta é uma aplicação local para uso individual e demonstração. O PIN
 > apenas separa visualmente a área do Thomas da página pública; ele não oferece
@@ -49,9 +49,8 @@ Set-Location -LiteralPath 'C:\Users\pe0b9\AppData\Roaming\Microsoft\Windows\Netw
 Start-Process .\index.html
 ```
 
-Não execute `docker compose up`, `mvn` ou Live Server para usar esta versão. Mantenha
-os arquivos da pasta juntos: o HTML carrega o CSS, o JavaScript, a logo e as imagens
-por caminhos relativos.
+A aplicação não precisa de servidor local. Mantenha os arquivos da pasta juntos: o
+HTML carrega o CSS, o JavaScript, a logo e as imagens por caminhos relativos.
 
 ## Primeiro acesso à área do Thomas
 
@@ -241,9 +240,12 @@ como protegeria qualquer documento com dados de clientes.
 | `script.js` | Navegação, formulários, regras de OS/estoque, relatórios e armazenamento local. |
 | `logo.svg` | Logo local da ThomasTurbano Mecânica. |
 | `images/` | Artes dos produtos e ilustrações da oficina. |
+| `README.md` | Este guia de abertura, uso e limitações da aplicação. |
+| `.gitignore` | Regras para ignorar arquivos locais e de compilação no controle de versão. |
 
-A pasta também pode conter arquivos Java, Docker ou de outras experiências anteriores.
-Eles **não são usados para abrir a versão atual pelo navegador**.
+A aplicação no navegador utiliza os arquivos listados acima e seus recursos locais.
+Os arquivos de backend Java, Docker e compilação de versões anteriores foram
+removidos; não é necessário procurá-los ou executá-los.
 
 ## Solução de problemas
 
